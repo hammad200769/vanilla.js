@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Search App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>Text Search Application</h1>
+
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search..." />
+            <button id="clearSearch">Clear</button>
+
+            <label>
+                
+                Case Sensitive
+                <input type="checkbox" id="caseSensitive">
+            </label>
+
+            <label>
+                Highlight Color:
+                <input type="color" id="highlightColor" value="#ffeb3b">
+            </label>
+        </div>
+
+        <div class="doc-controls">
+            <button id="addDocBtn">Add Document</button>
+            <select id="itemsPerPage">
+                <option value="2">2 per page</option>
+                <option value="3" selected>3 per page</option>
+                <option value="5">5 per page</option>
+            </select>
+        </div>
+
+        <div id="documentsContainer"></div>
+        <div id="pagination"></div>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h3 id="modalTitle">Add Document</h3>
+            <input type="text" id="docTitle" placeholder="Document Title">
+            <textarea id="docContent" placeholder="Document Content"></textarea>
+            <div class="modal-actions">
+                <button id="saveDoc">Save</button>
+                <button id="cancelDoc">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
